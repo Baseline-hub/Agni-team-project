@@ -76,7 +76,7 @@
           class="btn btn-primary flex-grow-1 py-3 fs-5 add-to-cart-btn"
           data-book-id="{{ $bookDetail->id ?? '' }}"
         >
-          <i class="fas fa-cart-plus me-2"></i> Add to Cart
+          <i class="fas fa-cart-plus me-2"></i> Add to Cart system
         </button>
 
         <button 
